@@ -1,0 +1,2 @@
+# ClassIslandForRust
+ClassIsland/ClassIsland的Rust重实现版本，适用于低于Windows10或者设备性能较差的用户
